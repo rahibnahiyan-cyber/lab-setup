@@ -1,61 +1,100 @@
 # Lab Setup
 
-A personal Kali Linux setup and learning repository. It collects a Kali workstation setup checklist, desktop wallpapers, a small Python practice script, and a local web authentication/session testing lab.
+A personal Kali Linux setup and cybersecurity learning repository. It contains workstation setup notes, cyber-themed desktop assets, Python practice work, small recon utilities, homework assignments, and controlled web security labs.
 
-> **Scope:** The web tests are for learning in a local, controlled environment. Only test systems and accounts that you own or have explicit permission to assess.
+> **Legal and ethical use:** Use these tools and labs only on systems you own or have explicit permission to test. Follow applicable laws and organizational rules.
 
-## Repository contents
+## Repository overview
 
 ```text
 .
-├── Kali Setup.txt                 # Kali package and workstation setup commands
+├── Kali Setup.txt                 # Kali workstation setup checklist and commands
 ├── LICENSE                        # MIT License
 ├── README.md
-├── SECURITY.md                    # Security reporting guidance
-├── Projects/
-│   └── New Folder/
-│       └── domain.txt             # Empty placeholder
-├── Wallpaper/                     # Desktop wallpaper and image assets
-├── programming-test/
-│   └── practice.py                # Python practice file
-└── web-test/
-    └── auth-session-lab/          # Local authentication/session lab and test artifacts
-        ├── server.py
-        ├── server_before_delete_lab.py
-        ├── server_before_idor.py
-        ├── server_before_update_lab.py
-        ├── run_all_tests.py
-        ├── test_admin_access.py
-        ├── test_invalid_login.py
-        ├── test_logout.py
-        ├── test_profile_access.py
-        ├── test_security_headers.py
-        ├── test_session_rotation.py
-        ├── test_session_timeout.py
-        ├── timeout_check.py
-        └── *.txt                  # Cookie/session and test notes
+├── SECURITY.md                    # Security and vulnerability reporting guidance
+├── assignments/python/            # Python homework exercises
+├── html/                          # HTML practice files
+├── projects/                      # Recon and experiment projects
+├── python/                        # Python practice scripts and utilities
+├── tools/                         # Small cybersecurity and network tools
+│   ├── ip-check/                  # Domain-to-IP lookup utility
+│   ├── recon-x/                   # Interactive recon tool
+│   └── sourcepull/                # Source download utility placeholder
+└── web-test/auth-session-lab/     # Local authentication and session security lab
 ```
 
-## What's here
+## What is included
 
-### Kali setup checklist
+### Kali Linux setup
 
-[`Kali Setup.txt`](Kali%20Setup.txt) contains commands and notes for configuring a Kali workstation. Topics include zram, Google Chrome, Free Download Manager, VirtualBox, Visual Studio Code and extensions, Flatpak, and desktop/system utilities. Review the commands and package sources before running them; adapt them to your system.
+[`Kali Setup.txt`](Kali%20Setup.txt) contains notes and commands for setting up a Kali Linux workstation, including desktop customization and installing tools such as Chrome, Visual Studio Code, VirtualBox, zram-related utilities, and Free Download Manager.
 
-### Wallpaper
+Review commands before running them and adapt them to the current Kali Linux release and your system configuration.
 
-`Wallpaper/` contains image assets for desktop customization, including Kali, terminal, and cyber-themed wallpapers.
+### Python practice and assignments
 
-### Python practice
+The [`python/`](python/) directory contains small Python scripts for experimenting with modules and basic programming concepts. The [`assignments/python/`](assignments/python/) directory contains numbered homework exercises.
 
-`programming-test/practice.py` is a small Python practice file.
+Examples can be run with:
 
-### Local authentication/session lab
+```bash
+python3 python/practice.py
+python3 python/test.py
+```
 
-`web-test/auth-session-lab/` contains a Python server, test scripts, earlier lab server versions, and text files used as test artifacts. The scripts cover authentication and invalid login behavior, logout, profile/admin access checks, security headers, session rotation, and timeout checks. The lab also includes scenarios relating to update/delete behavior and insecure direct object references (IDOR).
+### Recon tools
 
-Run or inspect the lab only in an isolated local environment, and verify its configuration before starting the server or tests.
+The [`tools/`](tools/) directory contains beginner-friendly Python utilities:
 
-## License and security
+- [`tools/ip-check/ipcheck.py`](tools/ip-check/ipcheck.py) resolves a domain name to an IP address.
+- [`tools/recon-x/reconx.py`](tools/recon-x/reconx.py) provides an interactive menu for domain lookup and placeholder DNS/port-checking options.
+- [`tools/sourcepull/sourcepull.py`](tools/sourcepull/sourcepull.py) is currently an empty placeholder.
 
-This project is available under the [MIT License](LICENSE). For security reporting guidance, see [SECURITY.md](SECURITY.md).
+Install the dependencies required by a script before running it. For example:
+
+```bash
+pip install pyfiglet termcolor
+python3 tools/ip-check/ipcheck.py
+python3 tools/recon-x/reconx.py
+```
+
+### Web authentication lab
+
+[`web-test/auth-session-lab/`](web-test/auth-session-lab/) contains a local Python server and test scripts for learning about authentication and session behavior. The lab includes tests and notes related to invalid login handling, session rotation, logout, timeout, profile access, administrator access, and security headers.
+
+Run this lab only in an isolated local environment. Inspect the server configuration, bind address, credentials, and test data before starting it:
+
+```bash
+cd web-test/auth-session-lab
+python3 server.py
+python3 run_all_tests.py
+```
+
+### HTML and projects
+
+The [`html/`](html/) directory contains HTML practice content. The [`projects/`](projects/) directory contains separate experiments and project folders, including a Recon-X project area.
+
+## Getting started
+
+Requirements:
+
+- Kali Linux or another Linux environment
+- Python 3
+- Python packages required by individual scripts
+
+Clone the repository:
+
+```bash
+git clone https://github.com/rahibnahiyan-cyber/lab-setup.git
+cd lab-setup
+```
+
+Python scripts are organized into separate folders, so run each script from the repository root or enter its directory according to its instructions.
+
+## Responsible use
+
+This repository is intended for learning, local practice, system setup, and authorized security testing. Do not use the scripts against third-party systems without permission. For security concerns or sensitive reports, see [`SECURITY.md`](SECURITY.md).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
