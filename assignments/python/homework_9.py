@@ -20,6 +20,9 @@ else:
     print("Unknown Service")
     m = input("Do you want to add new port and service? (y/n): ")
     if m == "y":
-        x = ports.update({int(input("Enter your port: "))})
-        y = ports.update({input("Enter your service: ")})
-        print(x, y)
+        ports.update({input("Enter your port: "): input("Enter your service: ")})
+        print(ports)
+    elif m == "n":
+        print("Thanks for using us")
+    else:
+        print("Unknown Command")
