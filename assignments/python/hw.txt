@@ -1,0 +1,130 @@
+Homework 01 — Target Information Manager
+
+একটি function তৈরি করবি get_target_info() নামে।
+
+Requirements:
+- IP address input নিতে হবে।
+- Port number input নিতে হবে।
+- Service name input নিতে হবে।
+- সব information Dictionary-তে রাখতে হবে।
+- Function থেকে Dictionary return করতে হবে।
+- সব information আলাদাভাবে print করতে হবে।
+
+
+Homework 02 — User Profile Manager
+
+একটি user profile Dictionary তৈরি করবি।
+
+Requirements:
+- Username
+- Age
+- Email
+- Country
+- Role
+
+সব information user-এর কাছ থেকে input নিবি।
+তারপর .keys(), .values() এবং .items() দিয়ে information দেখাবি।
+
+
+Homework 03 — Missing Key Detector
+
+একটি Dictionary তৈরি করবি:
+server = {    "ip": "192.168.1.10",    "port": 443,    "service": "https"}
+
+Requirements:
+- ip access করবি .get() দিয়ে।
+- hostname access করবি default value দিয়ে।
+- username access করবি default value দিয়ে।
+- status access করবি default value দিয়ে।
+- প্রতিটি result print করবি।
+
+
+Homework 04 — Dictionary Update Manager
+
+একটি Dictionary তৈরি করবি।
+
+Requirements:
+- প্রথমে ৩টি information রাখবি।
+- .update() দিয়ে দুটি existing value পরিবর্তন করবি।
+- .update() দিয়ে দুটি নতুন key যোগ করবি।
+- Final Dictionary print করবি।
+
+
+Homework 05 — Add and Delete Manager
+
+একটি Dictionary তৈরি করবি।
+
+Requirements:
+- User-এর কাছ থেকে ৩টি নতুন information নিবি।
+- Assignment ব্যবহার করে Dictionary-তে যোগ করবি।
+- .pop() দিয়ে একটি key remove করবি।
+- Removed value print করবি।
+- Final Dictionary print করবি।
+
+
+Homework 06 — Server Configuration Manager
+
+একটি server configuration Dictionary তৈরি করবি।
+
+তথ্য থাকবে:
+- hostname
+- ip
+- port
+- protocol
+- status
+- username
+
+Requirements:
+- সব information input নিতে হবে।
+- Function ব্যবহার করতে হবে।
+- Dictionary return করতে হবে।
+- User চাইলে একটি information update করতে পারবে।
+- Final configuration print করতে হবে।
+
+
+Homework 07 — Multiple Target Database
+
+একটি Dictionary-এর মধ্যে একাধিক target-এর information রাখবি।
+
+Requirements:
+- অন্তত ৩টি target রাখতে হবে।
+- প্রতিটি target-এর IP এবং port access করতে হবে।
+- একটি target-এর port update করতে হবে।
+- একটি target-এর information print করতে হবে।
+
+
+Homework 08 — Login Information Manager
+
+একটি basic login information manager তৈরি করবি।
+
+Requirements:
+- Username এবং password Dictionary-তে রাখতে হবে।
+- User-এর কাছ থেকে login information নিতে হবে।
+- Dictionary-এর information-এর সঙ্গে মিলিয়ে দেখতে হবে।
+- সঠিক হলে Login Successful।
+- ভুল হলে Login Failed।
+
+শুধু local practice-এর জন্য তৈরি করবি; বাস্তব password সংরক্ষণ করবি না।
+
+
+Homework 09 — Port Information Database
+
+একটি Dictionary তৈরি করবি যেখানে port number হবে key এবং service হবে value।
+
+Requirements:
+- User port number input দেবে।
+- Dictionary থেকে service খুঁজে বের করবি।
+- Port না থাকলে Unknown Service দেখাবি।
+- নতুন port এবং service যোগ করার ব্যবস্থা রাখবি।
+
+
+Homework 10 — Dictionary Search System
+
+একটি বড় Dictionary তৈরি করবি।
+
+Requirements:
+- অন্তত ১০টি key-value pair রাখতে হবে।
+- User একটি key input দেবে।
+- সেই key থাকলে তার value দেখাবি।
+- না থাকলে Not Found দেখাবি।
+- .get() ব্যবহার করতে হবে।

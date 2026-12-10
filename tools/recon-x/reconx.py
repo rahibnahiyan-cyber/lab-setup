@@ -1,8 +1,11 @@
-#Modules
 import socket
+import termcolor
+import pyfiglet
 
 
-#Functions
+banner = termcolor.colored(pyfiglet.figlet_format("RECON-X"), "blue")
+print(banner)
+
 def domain_lookup():
     try:
         domain = input("Enter your domain: ")
@@ -22,12 +25,6 @@ def port_checker():
 
 while True:
     print("""
-==================================================================
-                            RECON-X                               
-                       Network Recon Tool                         
-==================================================================
-
-
 [1] Domain to IP Lookup
 [2] Reverse DNS Lookup
 [3] Port Checker
